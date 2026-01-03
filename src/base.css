@@ -1,0 +1,9 @@
+@layer base {
+   :root {
+      color-scheme: dark;
+   }
+
+   body {
+      @apply font-sans bg-n-8 text-n-1 text-base;
+   }
+}
